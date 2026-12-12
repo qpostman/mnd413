@@ -1,7 +1,0 @@
-{
-  "name": "listenup",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "ListenUp: hear your readings, turn them into a short podcast and practice what you learned."
-}
